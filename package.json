@@ -30,7 +30,7 @@
     "@vue/test-utils": "^2.6.0",
     "concurrently": "^10.0.7",
     "jsdom": "^31.0.1",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.33",
     "postcss-html": "^2.0.1",
     "postcss-scss": "^4.0.9",
     "sass": "^1.108.2",
