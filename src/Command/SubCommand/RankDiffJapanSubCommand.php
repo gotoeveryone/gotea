@@ -127,8 +127,8 @@ class RankDiffJapanSubCommand implements RankDiffSubCommandInterface
 
             return compact('rankText', 'rank', 'players');
         }))->filter(function ($item) {
-            // タイトル者は含めない
-            return $item['rankText'] !== 'タイトル者';
+            // 段位別一覧にも掲載されるタイトル者欄は除外する
+            return !in_array($item['rankText'], ['タイトル者', '女性棋戦タイトル者'], true);
         })->toArray();
     }
 
