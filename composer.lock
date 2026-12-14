@@ -62,16 +62,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.409.0",
+            "version": "3.412.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "55e2c1f356e92c03bc27e3feac7029574fa1325d"
+                "reference": "7c50a367dec51d78d3d82c0df232dc25fdf035ad"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/55e2c1f356e92c03bc27e3feac7029574fa1325d",
-                "reference": "55e2c1f356e92c03bc27e3feac7029574fa1325d",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/7c50a367dec51d78d3d82c0df232dc25fdf035ad",
+                "reference": "7c50a367dec51d78d3d82c0df232dc25fdf035ad",
                 "shasum": ""
             },
             "require": {
@@ -153,9 +153,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.409.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.412.0"
             },
-            "time": "2026-11-29T21:25:05+00:00"
+            "time": "2026-12-04T19:04:16+00:00"
         },
         {
             "name": "cakephp/authentication",
@@ -725,22 +725,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.2",
+            "version": "8.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
+                "reference": "a3ffebc7223679af42c81b7047ae660e854540cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
-                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/a3ffebc7223679af42c81b7047ae660e854540cc",
+                "reference": "a3ffebc7223679af42c81b7047ae660e854540cc",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^3.2",
-                "guzzlehttp/psr7": "^3.6",
+                "guzzlehttp/psr7": "^3.6.1",
                 "php": "^7.4 || ^8.0",
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.0",
@@ -832,7 +832,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
+                "source": "https://github.com/guzzle/guzzle/tree/8.7.0"
             },
             "funding": [
                 {
@@ -848,7 +848,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T23:28:28+00:00"
+            "time": "2026-12-10T17:25:11+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -2444,16 +2444,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "3225b1890286c7f8f1b48aac013e8762b97679e7"
+                "reference": "82878b4f7289184a4b6b4fb1faa7daed492703a3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/3225b1890286c7f8f1b48aac013e8762b97679e7",
-                "reference": "3225b1890286c7f8f1b48aac013e8762b97679e7",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/82878b4f7289184a4b6b4fb1faa7daed492703a3",
+                "reference": "82878b4f7289184a4b6b4fb1faa7daed492703a3",
                 "shasum": ""
             },
             "require": {
@@ -2491,7 +2491,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v8.2.0"
+                "source": "https://github.com/symfony/filesystem/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -2511,7 +2511,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T13:28:56+00:00"
+            "time": "2026-11-29T17:33:35+00:00"
         },
         {
             "name": "symfony/http-client",
@@ -7224,16 +7224,16 @@
         },
         {
             "name": "symfony/process",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "2c176461fd9614ffa1bb292ca7c95205d0e928c9"
+                "reference": "34dfb1675eb910775c77fed852e9d7195e95ea50"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/2c176461fd9614ffa1bb292ca7c95205d0e928c9",
-                "reference": "2c176461fd9614ffa1bb292ca7c95205d0e928c9",
+                "url": "https://api.github.com/repos/symfony/process/zipball/34dfb1675eb910775c77fed852e9d7195e95ea50",
+                "reference": "34dfb1675eb910775c77fed852e9d7195e95ea50",
                 "shasum": ""
             },
             "require": {
@@ -7272,7 +7272,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v8.2.0"
+                "source": "https://github.com/symfony/process/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -7292,7 +7292,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T09:50:06+00:00"
+            "time": "2026-12-08T09:44:47+00:00"
         },
         {
             "name": "symfony/string",
