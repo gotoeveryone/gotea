@@ -228,16 +228,16 @@
         },
         {
             "name": "cakephp/authorization",
-            "version": "3.5.3",
+            "version": "3.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cakephp/authorization.git",
-                "reference": "6727b15a3006da323c23306d241e15efdca77a9c"
+                "reference": "ab69021488145bead6318da8281ceb9009847f78"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cakephp/authorization/zipball/6727b15a3006da323c23306d241e15efdca77a9c",
-                "reference": "6727b15a3006da323c23306d241e15efdca77a9c",
+                "url": "https://api.github.com/repos/cakephp/authorization/zipball/ab69021488145bead6318da8281ceb9009847f78",
+                "reference": "ab69021488145bead6318da8281ceb9009847f78",
                 "shasum": ""
             },
             "require": {
@@ -252,7 +252,7 @@
                 "cakephp/authentication": "^3.0 || ^4.0",
                 "cakephp/bake": "^3.2",
                 "cakephp/cakephp": "^5.1",
-                "cakephp/cakephp-codesniffer": "^5.1",
+                "cakephp/cakephp-codesniffer": "^5.3",
                 "phpunit/phpunit": "^10.5.58 || ^11.5.3 || ^12.4 || ^13.0"
             },
             "suggest": {
@@ -289,7 +289,7 @@
                 "issues": "https://github.com/cakephp/authorization/issues",
                 "source": "https://github.com/cakephp/authorization"
             },
-            "time": "2026-07-07T14:41:50+00:00"
+            "time": "2026-12-20T10:35:51+00:00"
         },
         {
             "name": "cakephp/cakephp",
